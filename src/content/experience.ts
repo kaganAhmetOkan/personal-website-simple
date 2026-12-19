@@ -1,27 +1,22 @@
-type Experience = {
-  duration: string;
-  title: string;
-  location: string;
-  href: string;
-};
+import { LandingDataListItem } from "@/components/common/LandingDataList";
 
-const experience: Experience[] = [
+const experience: LandingDataListItem[] = [
   {
-    duration: "Jun 2025 - Oct 2026",
+    label: "Jun 2025 - Oct 2026",
     title: "Full Stack Developer at ActionFlows AI",
-    location: "İstanbul, Türkiye - Hybrid",
+    subtitle: "İstanbul, Türkiye - Hybrid",
     href: "https://actionflows.ai",
   },
   {
-    duration: "Nov 2023 - Oct 2026",
-    title: "Frontend Developer",
-    location: "London, United Kingdom - Remote",
+    label: "Nov 2023 - Oct 2026",
+    title: "Frontend Developer at StartBase",
+    subtitle: "London, United Kingdom - Remote",
     href: "https://startbase.dev",
   },
   {
-    duration: "Apr 2024 - Nov 2024",
-    title: "Frontend Developer",
-    location: "Hamburg, Germany - Remote",
+    label: "Apr 2024 - Nov 2024",
+    title: "Frontend Developer at P-ick eGbR",
+    subtitle: "Hamburg, Germany - Remote",
     href: "https://www.linkedin.com/company/p-ick-ug",
   },
 ];

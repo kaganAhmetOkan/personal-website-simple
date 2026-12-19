@@ -1,8 +1,9 @@
-import { Section, Flex, Avatar, Heading } from "@radix-ui/themes";
+import { Flex, Avatar, Heading } from "@radix-ui/themes";
+import LandingSection from "./common/LandingSection";
 
 export default function Hero() {
   return (
-    <Section size={"2"}>
+    <LandingSection>
       <Flex direction={"row"} gap={"4"} align={"center"}>
         <Avatar src={"/me.jpg"} fallback="K" radius="full" size={"6"} />
         <Flex direction={"column"} gap={"2"}>
@@ -14,6 +15,6 @@ export default function Hero() {
           </Heading>
         </Flex>
       </Flex>
-    </Section>
+    </LandingSection>
   );
 }
