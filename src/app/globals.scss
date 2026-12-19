@@ -20,3 +20,9 @@ body {
   padding: 0;
   margin: 0;
 }
+
+main {
+  --default-font-family: var(--font-geist-sans);
+  --heading-font-family: var(--font-geist-sans);
+  --code-font-family: var(--font-geist-mono);
+}

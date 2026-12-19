@@ -1,19 +1,21 @@
+import "@radix-ui/themes/styles.css";
 import "./globals.scss";
 import { Geist, Geist_Mono } from "next/font/google";
+import Providers from "@/components/Providers";
 import type { Metadata } from "next";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
   display: "swap",
-  weight: ["400", "700"],
+  weight: ["200", "300", "600", "800"],
 });
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
   display: "swap",
-  weight: ["400", "700"],
+  weight: ["200", "300", "600", "800"],
 });
 
 export const metadata: Metadata = {
@@ -24,7 +26,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body>{children}</body>
+      <body>
+        <Providers>{children}</Providers>
+      </body>
     </html>
   );
 }

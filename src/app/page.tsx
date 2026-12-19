@@ -1,7 +1,9 @@
+import { Heading } from "@radix-ui/themes";
+
 export default function Home() {
   return (
     <main>
-      <h1>Hello, World!</h1>
+      <Heading size={"9"}>Hello, World!</Heading>
     </main>
   );
 }
