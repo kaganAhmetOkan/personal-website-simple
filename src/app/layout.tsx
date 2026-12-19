@@ -8,14 +8,14 @@ const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
   display: "swap",
-  weight: ["200", "300", "600", "800"],
+  weight: ["300", "400", "500", "700"],
 });
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
   display: "swap",
-  weight: ["200", "300", "600", "800"],
+  weight: ["300", "400", "500", "700"],
 });
 
 export const metadata: Metadata = {

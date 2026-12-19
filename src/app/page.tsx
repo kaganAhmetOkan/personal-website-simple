@@ -1,9 +1,14 @@
-import { Heading } from "@radix-ui/themes";
+import { Container } from "@radix-ui/themes";
+import Hero from "@/components/Hero";
+import About from "@/components/About";
 
 export default function Home() {
   return (
-    <main>
-      <Heading size={"9"}>Hello, World!</Heading>
-    </main>
+    <Container asChild size={"4"}>
+      <main>
+        <Hero />
+        <About />
+      </main>
+    </Container>
   );
 }
