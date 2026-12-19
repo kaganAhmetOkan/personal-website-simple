@@ -9,7 +9,7 @@ export default function Hero() {
           <Heading size={"5"} weight={"regular"}>
             Kağan Ahmet Okan
           </Heading>
-          <Heading size={"3"} weight={"regular"} color="gray">
+          <Heading size={"2"} weight={"regular"} color="gray">
             Software Developer
           </Heading>
         </Flex>
