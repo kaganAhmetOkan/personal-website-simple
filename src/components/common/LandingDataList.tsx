@@ -21,7 +21,9 @@ export default function LandingDataList({ data }: LandingDataListProps) {
         if (item.href) {
           value = (
             <Link color="gray" highContrast asChild>
-              <NextLink href={item.href}>{value}</NextLink>
+              <NextLink href={item.href} target="_blank">
+                {value}
+              </NextLink>
             </Link>
           );
         }
