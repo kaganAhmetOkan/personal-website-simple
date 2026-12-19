@@ -1,6 +1,6 @@
 import { LandingDataListItem } from "@/components/common/LandingDataList";
 
-const experience: LandingDataListItem[] = [
+const experience: readonly LandingDataListItem[] = [
   {
     label: "Jun 2025 - Oct 2026",
     title: "Full Stack Developer at ActionFlows AI",

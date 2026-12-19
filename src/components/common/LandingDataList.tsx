@@ -9,7 +9,7 @@ export type LandingDataListItem = {
 };
 
 type LandingDataListProps = {
-  data: LandingDataListItem[];
+  data: readonly LandingDataListItem[];
 };
 
 export default function LandingDataList({ data }: LandingDataListProps) {
@@ -37,7 +37,7 @@ export default function LandingDataList({ data }: LandingDataListProps) {
 
         return (
           <DataList.Item key={item.label + item.title}>
-            <DataList.Label>{item.label}</DataList.Label>
+            <DataList.Label minWidth={"150px"}>{item.label}</DataList.Label>
             <DataList.Value>{value}</DataList.Value>
           </DataList.Item>
         );
