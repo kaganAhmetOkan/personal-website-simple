@@ -1,7 +1,10 @@
 import { Flex, Avatar, Heading } from "@radix-ui/themes";
 import LandingSection from "./common/LandingSection";
+import { useTranslations } from "next-intl";
 
 export default function Hero() {
+  const t = useTranslations("Hero");
+
   return (
     <LandingSection>
       <Flex direction={"row"} gap={"4"} align={"center"}>
@@ -11,7 +14,7 @@ export default function Hero() {
             Kağan Ahmet Okan
           </Heading>
           <Heading size={"2"} weight={"regular"} color="gray">
-            Software Developer
+            {t("title")}
           </Heading>
         </Flex>
       </Flex>

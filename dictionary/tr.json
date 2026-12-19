@@ -1,0 +1,21 @@
+{
+  "Hero": {
+    "title": "Yazılım Geliştirici"
+  },
+  "About": {
+    "title": "Hakkımda",
+    "aboutMe": "React, Next.js, Tauri, TypeScript ve benzeri teknolojilerle web ve masaüstü uygulamaları geliştiren, 3+ yıllık deneyime sahip tutkulu bir yazılım geliştirici─prompt mühendisiyim."
+  },
+  "Experience": {
+    "title": "İş Deneyimi"
+  },
+  "Projects": {
+    "title": "Kişisel Projeler"
+  },
+  "Education": {
+    "title": "Eğitim"
+  },
+  "Contact": {
+    "title": "İletişim"
+  }
+}

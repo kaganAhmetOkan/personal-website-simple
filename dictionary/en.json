@@ -1,0 +1,21 @@
+{
+  "Hero": {
+    "title": "Software Developer"
+  },
+  "About": {
+    "title": "About",
+    "aboutMe": "I'm a dedicated software developer─prompt engineer with 3+ years of experience in making web and desktop applications using libraries such as React, Next.js, Tauri, TypeScript and more."
+  },
+  "Experience": {
+    "title": "Work Experience"
+  },
+  "Projects": {
+    "title": "Side Projects"
+  },
+  "Education": {
+    "title": "Education"
+  },
+  "Contact": {
+    "title": "Contact"
+  }
+}

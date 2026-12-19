@@ -1,13 +1,14 @@
 import { Text } from "@radix-ui/themes";
 import LandingSection from "./common/LandingSection";
+import { useTranslations } from "next-intl";
 
 export default function About() {
+  const t = useTranslations("About");
+
   return (
-    <LandingSection title="About">
+    <LandingSection title={t("title")}>
       <Text size={"2"} color="gray">
-        I'm a dedicated software developer─prompt engineer with 3+ years of
-        experience in making web and desktop applications using libraries such
-        as React, Next.js, Tauri, TypeScript and more.
+        {t("aboutMe")}
       </Text>
     </LandingSection>
   );
