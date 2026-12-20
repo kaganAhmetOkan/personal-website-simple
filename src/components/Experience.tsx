@@ -1,10 +1,12 @@
 import LandingSection from "./common/LandingSection";
 import LandingDataList from "./common/LandingDataList";
-import { experience } from "@/content/experience";
-import { useTranslations } from "next-intl";
+import { getExperience } from "@/lib/contentful/queries";
+import { getLocale, getTranslations } from "next-intl/server";
 
-export default function Experience() {
-  const t = useTranslations("Experience");
+export default async function Experience() {
+  const t = await getTranslations("Experience");
+  const locale = await getLocale();
+  const experience = await getExperience(locale);
 
   return (
     <LandingSection title={t("title")}>

@@ -1,10 +1,12 @@
 import LandingSection from "./common/LandingSection";
 import LandingDataList from "./common/LandingDataList";
-import { contacts } from "@/content/contacts";
-import { useTranslations } from "next-intl";
+import { getContacts } from "@/lib/contentful/queries";
+import { getLocale, getTranslations } from "next-intl/server";
 
-export default function Contact() {
-  const t = useTranslations("Contact");
+export default async function Contact() {
+  const t = await getTranslations("Contact");
+  const locale = await getLocale();
+  const contacts = await getContacts(locale);
 
   return (
     <LandingSection title={t("title")}>
