@@ -7,7 +7,7 @@ export default function Providers({ children }: PropsWithChildren) {
   return (
     <NextIntlClientProvider>
       <ThemeProvider attribute={"class"}>
-        <RadixTheme grayColor="sand" accentColor="amber" radius="large">
+        <RadixTheme grayColor="sand" accentColor="orange" radius="large">
           {children}
         </RadixTheme>
       </ThemeProvider>

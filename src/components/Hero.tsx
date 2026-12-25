@@ -1,7 +1,15 @@
 "use client";
 
 import { useEffect, useState, useTransition } from "react";
-import { Flex, Avatar, Heading, IconButton } from "@radix-ui/themes";
+import {
+  Flex,
+  Avatar,
+  Heading,
+  IconButton,
+  Button,
+  Link,
+  Badge,
+} from "@radix-ui/themes";
 import { MoonIcon, SunIcon, GlobeIcon } from "@radix-ui/react-icons";
 import { useLocale, useTranslations } from "next-intl";
 import { useTheme } from "next-themes";
@@ -34,13 +42,16 @@ export default function Hero() {
       <Flex direction={"row"} gap={"4"} align={"center"} justify={"between"}>
         <Flex direction={"row"} gap={"4"} align={"center"}>
           <Avatar src={"/me.jpg"} fallback="K" radius="full" size={"6"} />
-          <Flex direction={"column"} gap={"2"}>
+          <Flex direction={"column"} gap={"1"}>
             <Heading size={"5"} weight={"regular"}>
               Kağan Ahmet Okan
             </Heading>
             <Heading size={"2"} weight={"regular"} color="gray">
               {t("title")}
             </Heading>
+            <span>
+              <Badge>Ankara, Türkiye</Badge>
+            </span>
           </Flex>
         </Flex>
         <Flex gap={"4"} align={"center"}>
@@ -67,6 +78,20 @@ export default function Hero() {
             <GlobeIcon />
           </IconButton>
         </Flex>
+      </Flex>
+
+      <Flex>
+        <Button color="gray" variant="soft" asChild>
+          <Link
+            href={`/${locale}/resume.pdf`}
+            target="_blank"
+            download={`${t("resume")}_kagan_ahmet_okan.pdf`}
+            color="gray"
+            underline="none"
+          >
+            {t("resume")}
+          </Link>
+        </Button>
       </Flex>
     </LandingSection>
   );
